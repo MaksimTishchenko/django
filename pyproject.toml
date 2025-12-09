@@ -1,0 +1,25 @@
+[project]
+name = "django_app"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "MaksimTishchenko",email = "tmaxim.1997@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "django>=5.2.1,<6.0.0",
+    "django-debug-toolbar>=5.2.0,<6.0.0",
+    "gunicorn>=23.0.0,<24.0.0",
+    "psycopg[binary]>=3.1.0,<4.0.0"
+]
+
+[tool.poetry]
+packages = [
+    { include = "mysite", from = "src" },
+    { include = "polls", from = "src" }
+]
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
